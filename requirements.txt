@@ -1,0 +1,7 @@
+# 云端书签后端依赖（FastAPI + MongoDB + DeepSeek）
+fastapi==0.165.0
+uvicorn==0.54.0
+motor==3.7.1
+pymongo==4.20.2
+openai==3.61.0
+pydantic==2.14.4
